@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "音乐播放器应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "音乐播放器主界面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "我的音乐"
+    },
+    {
+      "name": "media_permission_reason",
+      "value": "需要访问您的音频文件，以便扫描和播放本地音乐"
+    }
+  ]
+}

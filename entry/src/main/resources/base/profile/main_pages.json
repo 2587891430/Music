@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/SplashScreen",
+    "pages/LayoutPage",
+    "pages/PlayerPage",
+    "pages/PlaylistDetailPage",
+    "pages/SearchPage",
+    "pages/DownloadPage"
+  ]
+}
